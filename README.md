@@ -1,6 +1,6 @@
 # skyejen / python
 
-Python portfolio and learning write-ups, part of **[skyejen.github.io](https://skyejen.github.io)**. Apps and projects, plus learning notes and the 100 Days of Code course.
+Software portfolio and Python learning write-ups, part of **[skyejen.github.io](https://skyejen.github.io)**. Apps and projects, plus learning notes and the 100 Days of Code course.
 
 Live at **https://skyejen.github.io/python**
 

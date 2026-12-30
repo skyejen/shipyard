@@ -2,9 +2,9 @@
 template: home.html
 ---
 
-# :material-language-python: Python
+# :material-code-tags: Software
 
-Python Hub: the things I've built, and the courses/tasks I'm working through to keep levelling up. Split into Portfolio and Learning.
+Software hub: the things I've built, and the courses/tasks I'm working through to keep levelling up. Split into Portfolio and Learning.
 
 ---
 
@@ -13,7 +13,7 @@ Python Hub: the things I've built, and the courses/tasks I'm working through to 
 <a class="sj-card" href="portfolio/" markdown="span">
 <span class="sj-card-icon">:material-briefcase-variant-outline:</span>
 <span class="sj-card-title">Portfolio</span>
-<span class="sj-card-desc" title="Apps and projects I've built in Python.">Apps and projects I've built in Python.</span>
+<span class="sj-card-desc" title="Apps, sites and automation I've built.">Apps, sites and automation I've built.</span>
 <span class="sj-card-meta">projects</span>
 </a>
 

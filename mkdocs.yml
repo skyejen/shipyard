@@ -1,6 +1,6 @@
-site_name: skyejen / python
+site_name: skyejen / software
 site_url: https://skyejen.github.io/python
-site_description: Python portfolio and learning by Jen - apps, projects, and the 100 Days of Python course.
+site_description: Software portfolio and learning by Jen - apps, sites, automation, and the 100 Days of Python course.
 site_author: skyejen
 
 repo_name: skyejen/python
@@ -27,8 +27,8 @@ theme:
     - search.suggest
     - content.code.copy
     - toc.follow
-  logo: images/python-v1-1.png
-  favicon: images/python-v1-1.png
+  logo: images/software-v1.png
+  favicon: images/software-v1.png
   icon:
     repo: fontawesome/brands/github
 
@@ -77,8 +77,11 @@ nav:
     - portfolio/index.md
     - Web Apps:
       - Detective Buggy: portfolio/detective-buggy.md
+      - The Living Stars (App): portfolio/living-stars.md
     - Automation:
       - Meeting Meerkat: portfolio/meeting-meerkat.md
+    - Sites:
+      - Portfolio Site: portfolio/portfolio-site.md
   - Learning:
     - learning/index.md
     - 100 Days of Python:
