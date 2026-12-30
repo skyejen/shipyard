@@ -1,0 +1,65 @@
+{
+  "generated": "2026-12-30",
+  "items": [
+    {
+      "title": "Coffee Machine (OOP)",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-16-coffee-machine-oop/",
+      "date": "2026-08-16",
+      "platform": "100 Days of Python"
+    },
+    {
+      "title": "Portfolio Site",
+      "url": "https://skyejen.github.io/shipyard/portfolio/portfolio-site/",
+      "date": "2026-08-09",
+      "platform": "Sites"
+    },
+    {
+      "title": "The Living Stars - a knowledge-graph star map",
+      "url": "https://skyejen.github.io/shipyard/portfolio/living-stars/",
+      "date": "2026-08-08",
+      "platform": "Web Apps"
+    },
+    {
+      "title": "Detective Buggy - A Bitter Bite",
+      "url": "https://skyejen.github.io/shipyard/portfolio/detective-buggy/",
+      "date": "2026-08-06",
+      "platform": "Web Apps"
+    },
+    {
+      "title": "Coffee Machine",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-15-coffee-machine/",
+      "date": "2026-07-23",
+      "platform": "100 Days of Python"
+    },
+    {
+      "title": "Higher Lower",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-14-higher-lower-game/",
+      "date": "2026-07-21",
+      "platform": "100 Days of Python"
+    },
+    {
+      "title": "Number Guessing Game",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-12-number-guessing-game/",
+      "date": "2026-07-07",
+      "platform": "100 Days of Python"
+    },
+    {
+      "title": "Tip Calculator",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-02-tip-calculator/",
+      "date": "2026-07-06",
+      "platform": "100 Days of Python"
+    },
+    {
+      "title": "Introducing the Modulo",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-03-introducing-the-modulo/",
+      "date": "2026-07-06",
+      "platform": "100 Days of Python"
+    },
+    {
+      "title": "Pizza Order Delivery",
+      "url": "https://skyejen.github.io/shipyard/learning/100-days-of-python/day-03-pizza-order-delivery/",
+      "date": "2026-07-06",
+      "platform": "100 Days of Python"
+    }
+  ]
+}
