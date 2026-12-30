@@ -1,8 +1,14 @@
-# :material-calendar-check-outline: Days
+# :material-language-python: 100 Days of Python
 
-This section contains exercises I've completed working through [Angela Yu's course](https://www.udemy.com/course/100-days-of-code/), grouped by day. Some days are a single exercise, some are a handful, and I add them as I work through the course.
+My hands-on Python learning, currently working through [Angela Yu's 100 Days of Python](https://www.udemy.com/course/100-days-of-code/). Angela is an exceptional teacher and I adore her approach. The course is diverse and challenging, but she makes me feel like she's right beside me through every hurdle.
+
+I originally started this course a while back, got to around 25%, really enjoyed it, but then switched to other things. I'm coming back having done CS50x, 10+ years in QA, tech and release ops, and some cyber adventures on TryHackMe, and I feel noticeably more confident tackling problems now, even when they take time. I've reset to Day 1, because writing Python independently is the goal.
 
 ---
+
+## Days
+
+This section contains exercises I've completed working through [Angela Yu's course](https://www.udemy.com/course/100-days-of-code/), grouped by day. Some days are a single exercise, some are a handful, and I add them as I work through the course.
 
 <div class="sj-cards" markdown>
 
@@ -102,6 +108,19 @@ This section contains exercises I've completed working through [Angela Yu's cour
 <span class="sj-card-title">Coffee Machine</span>
 <span class="sj-card-desc" title="A working coffee machine: resources, coins, change, and profit.">A working coffee machine: resources, coins, change, and profit.</span>
 <span class="sj-card-meta">day 15 - intermediate</span>
+</a>
+
+</div>
+
+## Learning Notes
+
+<div class="sj-cards" markdown>
+
+<a class="sj-card" href="notes/" markdown="span">
+<span class="sj-card-icon">:material-notebook-outline:</span>
+<span class="sj-card-title">Learning Notes</span>
+<span class="sj-card-desc" title="Concepts and the odd hard-won lesson from the exercises.">Concepts and the odd hard-won lesson from the exercises (AI-assisted summary).</span>
+<span class="sj-card-meta">ai-assisted</span>
 </a>
 
 </div>

@@ -52,8 +52,10 @@
         /* remember which sections the user opened (survives navigation) */
         var KEY = "sj-nav-open";
         var toggles = document.querySelectorAll(".md-sidebar--primary input.md-nav__toggle");
+        /* a hub page lists its courses closed, whatever was open before */
+        var isHub = {{ "true" if page and page.is_index and page.ancestors | length == 1 else "false" }};
         try {
-          JSON.parse(sessionStorage.getItem(KEY) || "[]").forEach(function (id) {
+          if (!isHub) JSON.parse(sessionStorage.getItem(KEY) || "[]").forEach(function (id) {
             var t = document.getElementById(id);
             if (t) t.checked = true;
           });
@@ -64,7 +66,7 @@
           sessionStorage.setItem(KEY, JSON.stringify(open));
         };
         toggles.forEach(function (t) { t.addEventListener("change", persist); });
-        persist();
+        if (!isHub) persist();
       })();
     </script>
   {% endif %}
