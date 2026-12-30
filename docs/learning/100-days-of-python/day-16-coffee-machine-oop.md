@@ -1,3 +1,7 @@
+---
+date: 2026-08-16
+---
+
 # :material-language-python: Coffee Machine (OOP)
 
 _Day 16 - the same coffee machine as [Day 15](day-15-coffee-machine.md), rebuilt with Object-Oriented Programming. Each responsibility becomes its own class: the menu, the coffee maker, and the money machine._{ .sj-lead }

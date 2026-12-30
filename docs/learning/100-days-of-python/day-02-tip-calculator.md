@@ -1,3 +1,7 @@
+---
+date: 2026-07-06
+---
+
 # :material-language-python: Tip Calculator
 
 _Day 2 - split a bill and its tip between diners._{ .sj-lead }

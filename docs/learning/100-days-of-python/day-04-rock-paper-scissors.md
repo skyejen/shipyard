@@ -1,3 +1,7 @@
+---
+date: 2026-07-06
+---
+
 # :material-language-python: Rock Paper Scissors
 
 _Day 4 - play against the computer's random throw._{ .sj-lead }

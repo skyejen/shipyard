@@ -1,3 +1,7 @@
+---
+date: 2026-07-06
+---
+
 # :material-language-python: FizzBuzz
 
 _Day 5 - the classic, Fizz and Buzz from 1 to 100._{ .sj-lead }

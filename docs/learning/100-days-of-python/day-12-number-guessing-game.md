@@ -1,3 +1,7 @@
+---
+date: 2026-07-07
+---
+
 # :material-language-python: Number Guessing Game
 
 _Day 12 - guess the number in a set number of lives, easy or hard._{ .sj-lead }

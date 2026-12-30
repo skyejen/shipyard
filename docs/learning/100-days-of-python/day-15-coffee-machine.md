@@ -1,3 +1,7 @@
+---
+date: 2026-07-23
+---
+
 # :material-language-python: Coffee Machine
 
 _Day 15 - the first intermediate project, a working coffee machine that checks resources, takes coins, gives change, and keeps serving._{ .sj-lead }

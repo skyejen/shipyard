@@ -1,3 +1,7 @@
+---
+date: 2026-07-06
+---
+
 # :material-language-python: Highest Score
 
 _Day 5 - find the top score in a list._{ .sj-lead }

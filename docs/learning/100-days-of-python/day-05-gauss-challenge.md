@@ -1,3 +1,7 @@
+---
+date: 2026-07-06
+---
+
 # :material-language-python: Gauss Challenge
 
 _Day 5 - sum every number from 1 to 100._{ .sj-lead }

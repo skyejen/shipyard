@@ -1,3 +1,7 @@
+---
+date: 2026-07-06
+---
+
 # :material-language-python: Treasure Island
 
 _Day 3 - a branching choose-your-path treasure hunt, ASCII art and all._{ .sj-lead }
