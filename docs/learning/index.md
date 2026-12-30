@@ -1,4 +1,4 @@
-# :material-book-open-variant: Python Learning
+# :material-book-open-variant: Software Learning
 
 My hands-on Python learning, currently working through [Angela Yu's 100 Days of Python](https://www.udemy.com/course/100-days-of-code/). Angela is an exceptional teacher and I adore her approach. The course is diverse and challenging, but she makes me feel like she's right beside me through every hurdle.
 

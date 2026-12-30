@@ -21,7 +21,7 @@ Software hub: the things I've built, and the courses/tasks I'm working through t
 <span class="sj-card-icon">:material-book-open-variant:</span>
 <span class="sj-card-title">Learning</span>
 <span class="sj-card-desc" title="Courses, standalone projects, write-ups">Courses, standalone projects, write-ups</span>
-<span class="sj-card-meta">Courses &amp; notes</span>
+<span class="sj-card-meta">courses &amp; notes</span>
 </a>
 
 </div>

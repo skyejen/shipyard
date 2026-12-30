@@ -1,4 +1,4 @@
-# :material-code-tags: Software Portfolio
+# :material-briefcase-variant-outline: Software Portfolio
 
 Apps, sites and automation I've built, from full-stack web apps to small in-house tools. Each one is documented end to end.
 
