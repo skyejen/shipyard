@@ -1,10 +1,10 @@
-site_name: skyejen / software
-site_url: https://skyejen.github.io/python
+site_name: skyejen / shipyard
+site_url: https://skyejen.github.io/shipyard
 site_description: Software portfolio and learning by Jen - apps, sites, automation, and the 100 Days of Python course.
 site_author: skyejen
 
-repo_name: skyejen/python
-repo_url: https://github.com/skyejen/python
+repo_name: skyejen/shipyard
+repo_url: https://github.com/skyejen/shipyard
 
 # Local dev server address (so all sites can run side by side)
 dev_addr: 127.0.0.1:8002
@@ -73,6 +73,7 @@ hooks:
   - hooks/latest_feed.py
 
 nav:
+  - Home: index.md
   - Portfolio:
     - portfolio/index.md
     - Web Apps:

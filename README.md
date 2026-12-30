@@ -1,16 +1,16 @@
-# skyejen / python
+# skyejen / shipyard
 
 Software portfolio and Python learning write-ups, part of **[skyejen.github.io](https://skyejen.github.io)**. Apps and projects, plus learning notes and the 100 Days of Code course.
 
-Live at **https://skyejen.github.io/python**
+Live at **https://skyejen.github.io/shipyard**
 
 ## Local development
 
 This site shares a design system with my other repos via the `sj-theme` git submodule.
 
 ```bash
-git clone https://github.com/skyejen/python.git
-cd python
+git clone https://github.com/skyejen/shipyard.git
+cd shipyard
 git submodule update --init            # pull in sj-theme
 pip install "mkdocs-material>=9.7,<10" "pymdown-extensions>=10,<11"
 mkdocs serve                           # http://127.0.0.1:8002
